@@ -1,4 +1,4 @@
-MYDY LMS Client – Wiki
+# MYDY LMS Client – Wiki
 
 Welcome to the official wiki for the MYDY LMS Client (Unofficial) project.  
 This wiki provides structured documentation for all components of the client, including the API, frontend, and MCP server.
