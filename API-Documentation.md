@@ -14,32 +14,32 @@ Once the client is running, the API can be accessed at:
 
 ## Endpoints Overview
 
-### System
+### 1. System
 
 - `GET /api/` – Root endpoint with basic API info
 - `GET /api/health` – Health check
 
-### Authentication
+### 2. Authentication
 
 - `POST /api/auth/login` – Login with email and password
 - `GET /api/auth/me` – Get logged-in user profile
 - `GET /api/auth/creds` – View stored credentials
 - `DELETE /api/auth/logout` – Logout current user
 
-### Semesters
+### 4. Semesters
 
 - `GET /api/sem/` – List all semesters
 - `GET /api/sem/{sem_no}/course` – Courses in a semester
 
-### Courses
+### 5. Courses
 
 - `GET /api/course/{course_id}/docs` – Course contents
 
-### Documents
+### 6. Documents
 
 - `GET /api/doc/{doc_id}` – Document metadata, view, or download
 
-### Attendance
+### 7. Attendance
 
 - `GET /api/att/` – Overall attendance
 - `GET /api/att/courses` – Attendance for all courses
