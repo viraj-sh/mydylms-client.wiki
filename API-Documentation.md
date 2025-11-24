@@ -1,5 +1,3 @@
-# MYDY LMS API (Unofficial)
-
 This is the **FastAPI backend** of the MYDY LMS client.  
 It provides endpoints for authentication, semesters, courses, documents, and attendance data.
 
