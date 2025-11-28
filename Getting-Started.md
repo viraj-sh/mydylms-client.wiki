@@ -19,17 +19,7 @@ Releases will be available for **Windows**, **Linux**, and **macOS**.
 
 ## Prebuilt Releases
 
-### Overview
-
 Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
-
-### What You Get
-
-- Single executable or archive per OS
-- No setup required
-- Works offline
-
-### Available Platforms
 
 [![Windows (.exe)](<https://img.shields.io/badge/Windows_(.exe)-x64-blue?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/download/latest/mydylms-client.exe)
 [![Linux (.tar.gz)](<https://img.shields.io/badge/Linux_(.tar.gz)-x86__64-orange?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-linux.tar.gz)
@@ -39,39 +29,33 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 - **Linux (x86_64)** – `.tar.gz` archive
 - **macOS (arm64)** – `.zip` archive
 
-### Instructions per OS
-
 <details>
-<summary>Windows</summary>
+<summary>Instructions per OS</summary>
 
-1. Download [`mydylms-client.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-2. Double-click to run
-3. If SmartScreen appears, choose _More Info → Run Anyway_
-4. The client automatically starts the server and logs in the terminal
+**Windows**
 
-</details>
+- Download [`mydylms-client.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+- Double-click to run
+- If SmartScreen appears, choose _More Info → Run Anyway_
+- Client automatically starts server and logs in terminal
 
-<details>
-<summary>Linux</summary>
+**Linux**
 
-1. Download [`mydylms-client-linux.tar.gz`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-2. Extract:
+- Download [`mydylms-client-linux.tar.gz`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+- Extract and run:
 
-   ```bash
-   tar -xvzf mydylms-client-linux.tar.gz
-   chmod +x mydylms-client
-   ./mydylms-client
-   ```
+```bash
+tar -xvzf mydylms-client-linux.tar.gz
+chmod +x mydylms-client
+./mydylms-client
+```
 
-</details>
+**macOS**
 
-<details>
-<summary>macOS</summary>
-
-1. Download [`mydylms-client-macos.zip`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-2. Extract the archive
-3. If blocked, open **System Settings → Privacy & Security** to allow it
-4. Run normally
+- Download [`mydylms-client-macos.zip`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+- Extract archive
+- If blocked, allow in **System Settings → Privacy & Security**
+- Run normally
 
 </details>
 
@@ -79,16 +63,7 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 
 ## Building From Source
 
-### Overview
-
 For developers or contributors who want to modify the client.
-
-### Requirements
-
-- Git
-- Python
-
-### Steps
 
 <details>
 <summary>Step-by-step</summary>
@@ -113,15 +88,7 @@ python app.py
 
 ## Docker Deployment
 
-### Overview
-
 Run the client in a consistent environment on any OS.
-
-### Requirements
-
-- Docker Desktop or Docker Engine
-
-### Pull & Run
 
 <details>
 <summary>Commands</summary>
@@ -133,8 +100,6 @@ docker run -p 8000:8000 virajsh/mydylms-client
 
 </details>
 
-### Behavior
-
 - Backend and frontend start automatically
 - All endpoints exposed via port 8000
 
@@ -144,7 +109,7 @@ docker run -p 8000:8000 virajsh/mydylms-client
 
 1. Click the **Deploy to Render** button:
 
-   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=viraj-sh/mydylms-client)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=viraj-sh/mydylms-client)
 
 2. Render detects the app and configures deployment
 3. After the build, your client is online
@@ -153,18 +118,10 @@ docker run -p 8000:8000 virajsh/mydylms-client
 
 ## Available Services
 
-### Frontend
-
-- [http://localhost:8000](http://localhost:8000)
-
-### MCP Server
-
-- [http://localhost:8000/mcp](http://localhost:8000/mcp)
-
-### API Server
-
-- [http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)
-- Documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+- **Frontend:** [http://localhost:8000](http://localhost:8000)
+- **MCP Server:** [http://localhost:8000/mcp](http://localhost:8000/mcp)
+- **API Server:** [http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)
+- **API Docs:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
