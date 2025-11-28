@@ -1,31 +1,33 @@
 # Installation and Deployment Guide
 
-This guide explains every available method for installing and running **mydylms-client**. The explanations are written so that both beginners and advanced users can follow them with ease.
+This guide explains every available method for installing and running **mydylms-client**. Both beginners and advanced users can follow it easily.
 
 ---
 
 ## Overview
 
-The client can be used in three primary ways:
+The client can be used in several ways:
 
-1. [**Prebuilt Releases**](#1-using-prebuilt-releases-recommended) – The easiest and recommended option for **Windows**, **Linux** and **MacOS**.
-2. [**Build From Source**](#2-building-from-source) – Ideal for developers or contributors.
-3. [**Docker Deployment**](#3-running-with-docker) – Best for portable, isolated, or production-like environments.
-4. [**One-Click Hosting (Render)**](#4-deploying-on-render) – Fast deployment without managing servers.
+- [**Prebuilt Releases**](#prebuilt-releases) – Easiest option for **Windows**, **Linux**, **macOS**
+- [**Build From Source**](#building-from-source) – For developers and contributors
+- [**Docker Deployment**](#docker-deployment) – Portable, isolated, or production-like environments
+- [**One-Click Hosting (Render)**](#one-click-deployment-render) – Fast deployment without managing servers
 
 Releases will be available for **Windows**, **Linux**, and **macOS**.
 
 ---
 
-## 1. Using Prebuilt Releases (Recommended)
+## Prebuilt Releases
 
-Prebuilt binaries allow you to run the client instantly without installing compilers, runtimes, or dependencies.
+### Overview
+
+Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
 
 ### What You Get
 
-- A single executable or archive for your operating system.
-- No setup required besides downloading and launching.
-- Works offline once started.
+- Single executable or archive per OS
+- No setup required
+- Works offline
 
 ### Available Platforms
 
@@ -33,60 +35,53 @@ Prebuilt binaries allow you to run the client instantly without installing compi
 [![Linux (.tar.gz)](<https://img.shields.io/badge/Linux_(.tar.gz)-x86__64-orange?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-linux.tar.gz)
 [![macOS (.zip)](<https://img.shields.io/badge/macOS_(.zip)-arm64-lightgrey?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-macos.zip)
 
-- **Windows (x64)** – .exe file
-- **Linux (x86_64)** – .tar.gz archive
-- **macOS (arm64)** – .zip archive
+- **Windows (x64)** – `.exe` file
+- **Linux (x86_64)** – `.tar.gz` archive
+- **macOS (arm64)** – `.zip` archive
 
-> These releases will all be available on the latest release page.
+### Instructions per OS
 
-### How to Download and Run
+<details>
+<summary>Windows</summary>
 
-#### **Windows**
+1. Download [`mydylms-client.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+2. Double-click to run
+3. If SmartScreen appears, choose _More Info → Run Anyway_
+4. The client automatically starts the server and logs in the terminal
 
-1. Download [`mydylms-client.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest) from the Releases section.
-2. Double-click the file to run it.
-3. If Windows Defender SmartScreen appears, choose _More Info → Run Anyway_ (this happens because the binary is unsigned).
-4. Once running, the client will automatically start the server and show logs in the terminal.
+</details>
 
-#### **Linux**
+<details>
+<summary>Linux</summary>
 
-1. Download the [`mydylms-client-linux.tar.gz`](https://github.com/viraj-sh/mydylms-client/releases/latest) file.
-2. Extract it:
+1. Download [`mydylms-client-linux.tar.gz`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+2. Extract:
 
    ```bash
    tar -xvzf mydylms-client-linux.tar.gz
-   ```
-
-3. Make the file executable:
-
-   ```bash
    chmod +x mydylms-client
-   ```
-
-4. Run the client:
-
-   ```bash
    ./mydylms-client
    ```
 
-#### **macOS**
+</details>
 
-1. Download [`mydylms-client-macos.zip`](https://github.com/viraj-sh/mydylms-client/releases/latest).
-2. Extract by double-clicking the archive.
-3. If macOS blocks the app:
+<details>
+<summary>macOS</summary>
 
-   - Open **System Settings → Privacy & Security**
-   - Allow the app to run
+1. Download [`mydylms-client-macos.zip`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+2. Extract the archive
+3. If blocked, open **System Settings → Privacy & Security** to allow it
+4. Run normally
 
-4. Run the application normally.
-
-Once launched, the local server becomes available automatically. See **Available Services** below.
+</details>
 
 ---
 
-## 2. Building From Source (Without Docker)
+## Building From Source
 
-This option is for developers or anyone who wants to modify the client.
+### Overview
+
+For developers or contributors who want to modify the client.
 
 ### Requirements
 
@@ -95,131 +90,113 @@ This option is for developers or anyone who wants to modify the client.
 
 ### Steps
 
-1. **Clone the repository**
+<details>
+<summary>Step-by-step</summary>
 
-   ```bash
-   git clone https://github.com/viraj-sh/mydylms-client
-   cd mydylms-client
-   ```
+```bash
+git clone https://github.com/viraj-sh/mydylms-client
+cd mydylms-client
 
-2. **Create and activate a virtual environment**
+python -m venv venv
+venv\Scripts\activate   # Windows
+source venv/bin/activate   # macOS/Linux
 
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate   # Windows
-   source venv/bin/activate   # macOS/Linux
-   ```
+pip install --upgrade pip
+pip install -r requirements.txt
 
-3. **Install dependencies**
+python app.py
+```
 
-   ```bash
-   pip install --upgrade pip
-   pip install -r requirements.txt
-   ```
-
-4. **Run the client**
-
-   ```bash
-   python app.py
-   ```
-
-The app will start and all endpoints will be accessible automatically.
+</details>
 
 ---
 
-## 3. Running with Docker
+## Docker Deployment
 
-Docker lets you run the client in a consistent environment on any supported OS.
+### Overview
+
+Run the client in a consistent environment on any OS.
 
 ### Requirements
 
-- Docker Desktop or Docker Engine installed
+- Docker Desktop or Docker Engine
 
-### Pull & Run the Image
+### Pull & Run
+
+<details>
+<summary>Commands</summary>
 
 ```bash
 docker pull virajsh/mydylms-client:latest
-
 docker run -p 8000:8000 virajsh/mydylms-client
 ```
 
-### What Happens Internally
+</details>
 
-- Docker starts the backend server
-- Serves the frontend
-- Exposes all endpoints to your host machine through port 8000
+### Behavior
 
-This is ideal for deployments and servers.
+- Backend and frontend start automatically
+- All endpoints exposed via port 8000
 
 ---
 
-## 4. Deploying on Render
+## One-Click Deployment (Render)
 
-Render allows cloud deployment without managing hardware.
-
-### Steps
-
-1. Click the **Deploy to Render** button.
+1. Click the **Deploy to Render** button:
 
    [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=viraj-sh/mydylms-client)
 
-2. Render automatically detects the app and configures the deployment.
-3. After the build completes, your client is available online.
+2. Render detects the app and configures deployment
+3. After the build, your client is online
 
 ---
 
-## Available Services After Running the Client
+## Available Services
 
-### **Frontend**
+### Frontend
 
-This is the main user interface.
+- [http://localhost:8000](http://localhost:8000)
 
-- Accessible at:
-  [http://localhost:8000](http://localhost:8000)
+### MCP Server
 
-### **MCP Server Endpoint**
+- [http://localhost:8000/mcp](http://localhost:8000/mcp)
 
-All services start automatically when the executable or Docker container is launched.
+### API Server
 
-- Used for integrations with clients that support MCP:
-  [http://localhost:8000/mcp](http://localhost:8000/mcp)
-
-### **API Server**
-
-This is useful for testing routes and exploring API capabilities.
-
-- Runs at:
-  [http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)
-
-- The interactive API documentation is found at:
-  [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+- [http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)
+- Documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
 ## Troubleshooting
 
-### **Port Already in Use**
+<details>
+<summary>Port Already in Use</summary>
 
-If port **8000** is already being used by another application, the client will not start. You can:
-
-- Close the application that is using the port, **or**
-- Run the client on a different port:
+- Close the app using port 8000, **or**
+- Run client on another port:
 
 ```bash
 mydylms-client --port 9000
 ```
 
-### **macOS or Windows Blocking the App**
+</details>
 
-Unsigned binaries may be blocked by the operating system. To run the client:
+<details>
+<summary>macOS / Windows Blocking the App</summary>
 
-- On **Windows**, choose _More Info → Run Anyway_ when prompted by SmartScreen.
-- On **macOS**, go to **System Settings → Privacy & Security** and allow the app to run.
+- Windows: _More Info → Run Anyway_
+- macOS: **System Settings → Privacy & Security → Allow**
 
-### **Docker Issues**
+</details>
 
-If Docker encounters problems or stale caches, clean up with:
+<details>
+<summary>Docker Issues</summary>
+
+Clean caches and rebuild:
 
 ```bash
 docker system prune -af
 ```
+
+</details>
