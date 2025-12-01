@@ -9,11 +9,12 @@ This guide explains every available method for installing and running **mydylms-
 The client can be used in several ways:
 
 - [**Prebuilt Releases**](#prebuilt-releases) – Easiest option for **Windows**, **Linux**, **macOS**
-- [**Build From Source**](#building-from-source) – For developers and contributors
+- [**Running From Source**](#running-from-source) – For developers and contributors
+- [**Build From Source**](#building-from-source) – For users who want to generate their **own distributable build**.
 - [**Docker Deployment**](#docker-deployment) – Portable, isolated, or production-like environments
 - [**One-Click Hosting (Render)**](#one-click-deployment-render) – Fast deployment without managing servers
 
-Releases will be available for **Windows**, **Linux**, and **macOS**.
+Releases are be available for **Windows**, **Linux**, and **macOS**.
 
 ---
 
@@ -22,51 +23,58 @@ Releases will be available for **Windows**, **Linux**, and **macOS**.
 Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
 
 [![Windows (.exe)](<https://img.shields.io/badge/Windows_(.exe)-x64-blue?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/download/latest/mydylms-client.exe)
-[![Linux (.tar.gz)](<https://img.shields.io/badge/Linux_(.tar.gz)-x86__64-orange?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-linux.tar.gz)
-[![macOS (.zip)](<https://img.shields.io/badge/macOS_(.zip)-arm64-lightgrey?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-macos.zip)
+[![Linux (.tar.gz)](<https://img.shields.io/badge/Linux_-x86__64-orange?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-linux.tar.gz)
+[![macOS (.zip)](<https://img.shields.io/badge/macOS-arm64-lightgrey?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest/download/mydylms-client-macos.zip)
 
 - **Windows (x64)** – `.exe` file
-- **Linux (x86_64)** – `.tar.gz` archive
-- **macOS (arm64)** – `.zip` archive
+- **Linux (x86_64)** – script
+- **macOS (arm64)** – script
 
 <details>
 <summary>Instructions per OS</summary>
 
 **Windows**
 
-- Download [`mydylms-client.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+- Download [`mydylms-client-win-x64.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
 - Double-click to run
 - If SmartScreen appears, choose _More Info → Run Anyway_
 - Client automatically starts server and logs in terminal
 
-**Linux**
+### **Linux**
 
-- Download [`mydylms-client-linux.tar.gz`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-- Extract and run:
+* Download the Linux executable:
+  [`mydylms-client-linux-x86_64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+
+* Make it executable and run:
 
 ```bash
-tar -xvzf mydylms-client-linux.tar.gz
-chmod +x mydylms-client
-./mydylms-client
+chmod +x mydylms-client-linux-x86_64
+./mydylms-client-linux-x86_64
 ```
 
-**macOS**
+### **macOS**
 
-- Download [`mydylms-client-macos.zip`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-- Extract archive
-- If blocked, allow in **System Settings → Privacy & Security**
-- Run normally
+* Download the macOS executable:
+  [`mydylms-client-macos-arm64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
+
+* If macOS blocks it, allow it in:
+  **System Settings → Privacy & Security → Allow Anyway**
+
+* Run it normally (double-click or from terminal):
+
+```bash
+chmod +x mydylms-client-macos-arm64
+./mydylms-client-macos-arm64
+```
 
 </details>
 
 ---
 
-## Building From Source
+## Running From Source
 
 For developers or contributors who want to modify the client.
 
-<details>
-<summary>Step-by-step</summary>
 
 ```bash
 git clone https://github.com/viraj-sh/mydylms-client
@@ -77,31 +85,91 @@ venv\Scripts\activate   # Windows
 source venv/bin/activate   # macOS/Linux
 
 pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirements/base.txt
 
 python app.py
 ```
 
-</details>
+---
+
+## Building From Source
+
+For users who want to generate their **own distributable build** (same as the releases provided).
+
+```bash
+git clone https://github.com/viraj-sh/mydylms-client
+cd mydylms-client
+
+# Create virtual environment
+python -m venv venv
+venv\Scripts\activate        # Windows
+source venv/bin/activate     # macOS/Linux
+
+# Install dependencies
+pip install --upgrade pip
+pip install -r requirements/dev.txt
+
+# Build the client using the spec file
+pyinstaller specs/win_x64.spec # for windows
+pyinstaller specs/macos_arm64.spec # for macOS
+
+# Final build output will appear in:
+#   dist/mydylms-client/
+```
 
 ---
 
 ## Docker Deployment
 
 Run the client in a consistent environment on any OS.
+<details>
+
+<summary>1. Using Prebuilt Image (Docker Hub)</summary>
+
+    docker pull virajsh/mydylms-client:latest
+    docker run -p 8000:8000 virajsh/mydylms-client:latest
+
+
+* Backend & frontend start automatically
+* App available at **[http://localhost:8000](http://localhost:8000)**
+</details>
 
 <details>
-<summary>Commands</summary>
 
-```bash
-docker pull virajsh/mydylms-client:latest
-docker run -p 8000:8000 virajsh/mydylms-client
-```
+<summary>2. Build the Image Yourself (From Source)</summary>
+
+Clone the repository and build locally:
+
+    git clone https://github.com/viraj-sh/mydylms-client.git
+    cd mydylms-client
+    docker build -t mydylms-client .
+    docker run -p 8000:8000 mydylms-client
+
 
 </details>
 
-- Backend and frontend start automatically
-- All endpoints exposed via port 8000
+<details>
+
+<summary>3. Using Docker Compose (Works With Either Local or Hub Image)</summary>
+
+You can use the `docker-compose.yaml` provided in the repo root.
+
+#### **Using the prebuilt image (default in compose file):**
+
+
+    docker compose up
+
+
+#### **Using your locally built image:**
+
+
+    docker build -t mydylms-client .
+    docker compose up
+
+
+(Compose will pick up the local image automatically if the names match.)
+
+</details>
 
 ---
 
@@ -109,7 +177,7 @@ docker run -p 8000:8000 virajsh/mydylms-client
 
 1. Click the **Deploy to Render** button:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=viraj-sh/mydylms-client)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
 
 2. Render detects the app and configures deployment
 3. After the build, your client is online
