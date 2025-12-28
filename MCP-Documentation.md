@@ -43,14 +43,12 @@ The MCP server exposes the following operations:
 | `login_user`                | Authenticate a user with email and password.                |
 | `validate_login_session`    | Validates the current login session/token.                  |
 | `get_user_profile`          | Fetch the logged-in user's profile.                         |
-| `get_user_credentials`      | Fetch the stored user credentials (passwords not returned). |
 | `logout_user`               | Logout the current user session.                            |
 | `get_all_semesters`         | Retrieve a list of all semesters.                           |
 | `get_semester_courses`      | Retrieve all courses for a specific semester.               |
 | `get_course_documents`      | List all documents for a specific course.                   |
 | `get_document_by_id`        | Retrieve metadata, view, or download a document by ID.      |
 | `get_overall_attendance`    | Get overall attendance for the user.                        |
-| `get_all_course_attendance` | Get attendance for all courses.                             |
 | `get_course_attendance`     | Get attendance for a specific course.                       |
 
 ---
@@ -87,12 +85,3 @@ Once connected to the MCP server, users can interact with the LMS through natura
 
   - "Give me the current system info."
   - "Check the server health and uptime."
-
----
-
-## Disclaimer
-
-This MCP server is **unofficial** and intended for **educational and personal use**.
-It is **not affiliated with or endorsed by DY Patil University**.
-
-Use responsibly. The author is **not responsible for misuse, data loss, or violations of institutional policies**.
