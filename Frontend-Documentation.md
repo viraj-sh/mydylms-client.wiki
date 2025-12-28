@@ -1,8 +1,3 @@
-**Note:** This is an unofficial frontend for the [mydylms-api](api.md).  
-It is made purely for educational purposes and is **not affiliated with or endorsed by DY Patil or mydy**. Logos and branding used here are for demonstration only.
-
----
-
 ## Preview
 
 | Dashboard                                      | Login                                           |
@@ -26,7 +21,7 @@ This frontend provides a user interface for:
 - Searching and filtering documents by title and type.
 - Logging out.
 
-It is designed to work **exclusively with the [mydylms-api](api.md)**. Nothing will function without the API.
+It is designed to work **exclusively with the [mydylms-api](https://github.com/viraj-sh/mydylms-client/wiki/API-Documentation)**. Nothing will function without the API.
 
 ---
 
@@ -63,14 +58,7 @@ It is designed to work **exclusively with the [mydylms-api](api.md)**. Nothing w
 
 ## Technical Details
 
-- Communicates exclusively with the [mydylms-api](api.md).
-- Default API URL: `http://127.0.0.1:8000/api`.
+- Communicates exclusively with the [mydylms-api](https://github.com/viraj-sh/mydylms-client/wiki/API-Documentation).
+- Default API URL: `http://localhost:8000/api`.
 - Fully client-side; depends on the API for data.
 - JS files are structured according to the API endpoints.
-
----
-
-## Disclaimer
-
-This frontend is **unofficial** and intended for **personal/educational use**.  
-DY Patil or MyDY is **not associated** with this project.
