@@ -1,12 +1,4 @@
-## Preview
 
-| Dashboard                                      | Login                                           |
-| :-------------------------------------------- | :-------------------------------------------- |
-| <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_dashboard.png" width="500" height="300"/> | <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_login.png" width="500" height="300"/> |
-
-| Attendance                                    | Profile                                         |
-| :------------------------------------------- | :-------------------------------------------- |
-| <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_attendance.png" width="500" height="300"/> | <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_profile.png" width="500" height="300"/> |
 
 
 ---
@@ -62,3 +54,13 @@ It is designed to work **exclusively with the [mydylms-api](https://github.com/v
 - Default API URL: `http://localhost:8000/api`.
 - Fully client-side; depends on the API for data.
 - JS files are structured according to the API endpoints.
+
+## Preview
+
+| Dashboard | Login |
+| :-------- | :---- |
+| <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_dashboard.png" width="400"/> | <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_login.png" width="400"/> |
+
+| Attendance | Profile |
+| :--------- | :------ |
+| <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_attendance.png" width="400"/> | <img src="https://raw.githubusercontent.com/viraj-sh/mydylms-client/refs/heads/main/.github/assets/preview_profile.png" width="400"/> |
