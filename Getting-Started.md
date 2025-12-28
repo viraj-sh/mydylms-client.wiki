@@ -22,9 +22,18 @@ Releases are be available for **Windows**, **Linux**, and **macOS**.
 
 Prebuilt binaries let you run the client instantly without installing compilers, runtimes, or dependencies.
 
-[![Windows (.exe)](<https://img.shields.io/badge/Windows_(.exe)-x64-blue?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest)
-[![Linux (.tar.gz)](<https://img.shields.io/badge/Linux_-x86__64-orange?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest)
-[![macOS (.zip)](<https://img.shields.io/badge/macOS-arm64-lightgrey?style=flat-square>)](https://github.com/viraj-sh/mydylms-client/releases/latest)
+<a href="https://github.com/viraj-sh/mydylms-client/releases/latest" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Windows_(.exe)-x64-blue?style=flat-square" alt="Windows (.exe)">
+</a>
+
+<a href="https://github.com/viraj-sh/mydylms-client/releases/latest" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Linux_-x86__64-orange?style=flat-square" alt="Linux (.tar.gz)">
+</a>
+
+<a href="https://github.com/viraj-sh/mydylms-client/releases/latest" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/macOS-arm64-lightgrey?style=flat-square" alt="macOS (.zip)">
+</a>
+
 
 - **Windows (x64)** – `.exe` file
 - **Linux (x86_64)** – script
