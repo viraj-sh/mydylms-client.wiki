@@ -42,11 +42,4 @@ The client can be run using:
 - Docker image  
 - Local development environment
 
-For detailed setup instructions, refer to the main repository [README](https://github.com/viraj-sh/mydylms-client?tab=readme-ov-file#mydy-lms-client-unofficial).
-
----
-
-## Disclaimer
-
-This is an unofficial project intended for personal and educational use.  
-It is not affiliated with DY Patil, MYDY, or any official LMS service.
+For quick setup instructions, refer to the main repository [Installation & Usage](https://github.com/viraj-sh/mydylms-client?tab=readme-ov-file#installation--usage).
