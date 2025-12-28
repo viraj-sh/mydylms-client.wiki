@@ -36,7 +36,7 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 
 **Windows**
 
-- Download `mydylms-client-win-x64.exe`
+- Download [`mydylms-client-win-x64.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
 - Double-click to run
 - If SmartScreen appears, choose _More Info → Run Anyway_
 - Client automatically starts server and logs in terminal
@@ -44,7 +44,7 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 ### **Linux**
 
 * Download the Linux executable:
-  `mydylms-client-linux-x86_64`
+  [`mydylms-client-linux-x86_64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
 
 * Make it executable and run:
 
@@ -56,7 +56,7 @@ chmod +x mydylms-client-linux-x86_64
 ### **macOS**
 
 * Download the macOS executable:
-  `mydylms-client-macos-arm64`
+  [`mydylms-client-macos-arm64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
 
 * If macOS blocks it, allow it in:
   **System Settings → Privacy & Security → Allow Anyway**
