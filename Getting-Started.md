@@ -195,8 +195,7 @@ You can use the `docker-compose.yaml` provided in the repo root.
 ## One-Click Deployment (Render)
 
 1. Click the **Deploy to Render** button:
-
-  [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
+- [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
 
 2. Render detects the app and configures deployment
 3. After the build, your client is online
@@ -217,8 +216,8 @@ You can use the `docker-compose.yaml` provided in the repo root.
 <details>
 <summary>Port Already in Use</summary>
 
-- Stop the app running on current, **and**
-- Run client on another port:
+- Stop the app running on current port, **and**
+- Run client on another port using the `--port` flag:
 
 ```bash
 mydylms-client --port 9000
