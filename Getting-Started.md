@@ -31,44 +31,59 @@ Prebuilt binaries let you run the client instantly without installing compilers,
 - **Linux (x86_64)** – script
 - **macOS (arm64)** – script
 
+<h3>Instructions per OS</h3>
+
 <details>
-<summary>Instructions per OS</summary>
-
-**Windows**
-
-- Download [`mydylms-client-win-x64.exe`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-- Double-click to run
-- If SmartScreen appears, choose _More Info → Run Anyway_
-- Client automatically starts server and logs in terminal
-
-### **Linux**
-
-* Download the Linux executable:
-  [`mydylms-client-linux-x86_64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-
-* Make it executable and run:
-
-```bash
-chmod +x mydylms-client-linux-x86_64
-./mydylms-client-linux-x86_64
-```
-
-### **macOS**
-
-* Download the macOS executable:
-  [`mydylms-client-macos-arm64`](https://github.com/viraj-sh/mydylms-client/releases/latest)
-
-* If macOS blocks it, allow it in:
-  **System Settings → Privacy & Security → Allow Anyway**
-
-* Run it normally (double-click or from terminal):
-
-```bash
-chmod +x mydylms-client-macos-arm64
-./mydylms-client-macos-arm64
-```
-
+  <summary><strong>Windows</strong></summary>
+  <ul>
+    <li>
+      Download
+      <a href="https://github.com/viraj-sh/mydylms-client/releases/latest">
+        <code>mydylms-client-win-x64.exe</code>
+      </a>
+    </li>
+    <li>Double-click to run</li>
+    <li>If SmartScreen appears, choose <em>More Info → Run Anyway</em></li>
+    <li>Client automatically starts the server and logs in the terminal</li>
+  </ul>
 </details>
+
+<details>
+  <summary><strong>Linux</strong></summary>
+  <ul>
+    <li>
+      Download 
+      <a href="https://github.com/viraj-sh/mydylms-client/releases/latest">
+        <code>mydylms-client-linux-x86_64</code>
+      </a>
+    </li>
+    <li>Make it executable and run:</li>
+  </ul>
+
+  <pre><code>chmod +x mydylms-client-linux-x86_64
+./mydylms-client-linux-x86_64</code></pre>
+</details>
+
+<details>
+  <summary><strong>macOS</strong></summary>
+  <ul>
+    <li>
+      Download 
+      <a href="https://github.com/viraj-sh/mydylms-client/releases/latest">
+        <code>mydylms-client-macos-arm64</code>
+      </a>
+    </li>
+    <li>
+      If macOS blocks it, allow it in:<br>
+      <strong>System Settings → Privacy &amp; Security → Allow Anyway</strong>
+    </li>
+    <li>Run it normally (double-click or from terminal):</li>
+  </ul>
+
+  <pre><code>chmod +x mydylms-client-macos-arm64
+./mydylms-client-macos-arm64</code></pre>
+</details>
+
 
 ---
 
