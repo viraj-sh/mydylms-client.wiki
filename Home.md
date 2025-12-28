@@ -42,4 +42,6 @@ The client can be run using:
 - Docker image  
 - Local development environment
 
+> For **detailed** setup instructions, refer to the [Getting Started](https://github.com/viraj-sh/mydylms-client/wiki/Getting-Started) page.
+
 For quick setup instructions, refer to the main repository [Installation & Usage](https://github.com/viraj-sh/mydylms-client?tab=readme-ov-file#installation--usage).
