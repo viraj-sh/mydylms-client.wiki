@@ -1,8 +1,3 @@
-
-
-
----
-
 ## Overview
 
 This frontend provides a user interface for:
