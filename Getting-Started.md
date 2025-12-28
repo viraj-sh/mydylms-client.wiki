@@ -195,6 +195,7 @@ You can use the `docker-compose.yaml` provided in the repo root.
 ## One-Click Deployment (Render)
 
 1. Click the **Deploy to Render** button:
+
    [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
 
 2. Render detects the app and configures deployment
