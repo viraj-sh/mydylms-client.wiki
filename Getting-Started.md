@@ -103,7 +103,7 @@ source venv/bin/activate   # macOS/Linux
 pip install --upgrade pip
 pip install -r requirements/base.txt
 
-python app.py
+python app.py   # use --debug for logs (default: --quiet)
 ```
 
 ---
@@ -128,9 +128,9 @@ pip install -r requirements/dev.txt
 # Build the client using the spec file
 pyinstaller specs/win_x64.spec # for windows
 pyinstaller specs/macos_arm64.spec # for macOS
-
+pyinstaller specs/linux_x86_64.spec # for linux
 # Final build output will appear in:
-#   dist/mydylms-client/
+# dist/mydylms-client/
 ```
 
 ---
@@ -161,7 +161,8 @@ Clone the repository and build locally:
     docker build -t mydylms-client .
     docker run -p 8000:8000 mydylms-client
 
-
+* Backend & frontend start automatically
+* App available at **[http://localhost:8000](http://localhost:8000)**
 </details>
 
 <details>
@@ -185,6 +186,8 @@ You can use the `docker-compose.yaml` provided in the repo root.
 
 (Compose will pick up the local image automatically if the names match.)
 
+* Backend & frontend start automatically
+* App available at **[http://localhost:8000](http://localhost:8000)**
 </details>
 
 ---
@@ -193,7 +196,7 @@ You can use the `docker-compose.yaml` provided in the repo root.
 
 1. Click the **Deploy to Render** button:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
+  [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/viraj-sh/mydylms-client)
 
 2. Render detects the app and configures deployment
 3. After the build, your client is online
@@ -204,8 +207,8 @@ You can use the `docker-compose.yaml` provided in the repo root.
 
 - **Frontend:** [http://localhost:8000](http://localhost:8000)
 - **MCP Server:** [http://localhost:8000/mcp](http://localhost:8000/mcp)
-- **API Server:** [http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)
-- **API Docs:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+- **API Server:** [http://localhost:8000/api](http://127.0.0.1:8000/api)
+- **API Docs:** [http://localhost:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
