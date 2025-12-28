@@ -217,7 +217,7 @@ You can use the `docker-compose.yaml` provided in the repo root.
 <details>
 <summary>Port Already in Use</summary>
 
-- Close the app using port 8000, **or**
+- Stop the app running on current, **and**
 - Run client on another port:
 
 ```bash
